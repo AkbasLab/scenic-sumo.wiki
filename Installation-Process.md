@@ -1,11 +1,11 @@
 ## Python Version
-Python 3.8 is used because 3.9 is not supported currently. The link 
+Python 3.8 is used because 3.9 is not supported currently. Go to https://www.python.org/downloads/release/python-3810/ and follow the instillation process. 
 
 ## Installing `scenic`
 `pip install scenic`
 
 ## Add model.scenic
-In the scenic library that was installed at  `...Python38\Lib\scenic` you will need to add a folder to the **simulators** folder called **sumo**. Inside this folder add the `model.scenic` folder found in the scenic-sumo package. The file creates all of the objects that will be used in the scenarios.
+In the scenic library that was installed you will need to add a folder to the **simulators** folder called **sumo**. Inside this folder add the `model.scenic` folder found in the scenic-sumo package. The file creates all of the objects that will be used in the scenarios.
 
 ## Installing Sumo
 Go to https://www.eclipse.org/sumo/ and follow the steps for your specific operating system.
