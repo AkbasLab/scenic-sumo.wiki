@@ -36,8 +36,16 @@ r - denotes a red light
 The pedestrian object allows the user to create a pedestrian and assign them a path to follow throughout the simulation. The pedestrian object has five attributes name, route, departTime, distance, and arrivalPos. Examples are as follows:
 
 `person.name = "Bill"`  
-The pedestrian's name must be unique.
+> The pedestrian's name must be unique.
 
 `person.route = ["startRoad", "endRoad"]`
-The road must have allow t
+> The route must have a sidewalk or cross walk for the pedestrian to be able to complete the path.
 
+`person.departTime = 0`  
+> The pedestrian will be delayed until the depart time matches the step in the simulation.
+
+`person.distance = 0`  
+> The pedestrian will be placed 10 units away from the starting node.
+
+`person.arrivalPos = 10`
+> Sets the pedestrians arrival position.
