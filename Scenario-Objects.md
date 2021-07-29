@@ -35,6 +35,13 @@ The car object allows the user to create a car and give a route to follow throug
 > Sets the gui to track the car. If not specified than option 0 will be chosen.  
 0 - The car will not be tracked.
 1 - The car will be tracked buy the gui.
+
+`Car.color = [255,0,0,255]`  
+> Sets the color for the highlight on a car. The color given above is red.
+
+`Car.size = 5`  
+> Sets the size of the highlight circle. The preset is 5.  
+
 ## Traffic Light Object
 The traffic light object allows the user to create a traffic light in the scene and set the phases of the traffic light. The traffic light object controls sidewalks as well. The traffic light has three attributes name, state, and duration. Examples are as follows:
 
