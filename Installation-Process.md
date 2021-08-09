@@ -14,5 +14,8 @@ Go to https://www.eclipse.org/sumo/ and follow the steps for your specific opera
 Go to https://sumo.dlr.de/docs/TraCI/Interfacing_TraCI_from_Python.html and follow the steps to use the sumo tools directory. If you encounter and issue with the SUMO_HOME variable not being declared go to https://sumo.dlr.de/docs/Basics/Basic_Computer_Skills.html#additional_environment_variables
 
 ## Reconfigure *.sumocfg Files
-The *.sumocfg files found in the Map/<mapName> folders need to be reconfigured to have the correct relative path. To reconfigure a file open the .net.xml file that has the same name. Then under `Edit` select `Open in sumo-gui`. Then save the file with the same name as the existing *.sumocfg file. Repeat this process for every map used.
+The *.sumocfg files found in the Map/<mapName> folders need to be reconfigured to have the correct relative path. To reconfigure a file open the .net.xml file that has the same name. Then under `Edit` select `Open in sumo-gui`. Then save the file with the same name as the existing *.sumocfg file. Repeat this process for every map used.  
+
+## Running scenic-sumo.py  
+From the command line make sure you're in the directory that scenic-sumo is in. From there enter `python scenic-sumo.py -sc scenicFileName.scenic -so sumoFileName.sumocfg`. To set parameters for the SUMO simulation edit the commands in the config.py file to suite your needs.
 
