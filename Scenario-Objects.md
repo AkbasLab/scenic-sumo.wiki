@@ -29,11 +29,14 @@ The car object allows the user to create a car and give a route to follow throug
 2 - The car will be placed on the coordinates given.  
 
 `Car.speed = 10`  
-> Sets the cars speed to the value given. If speed is -1 than the car will assume the speed given by the road it is on.
+> Sets the cars speed to the value given. If speed is -1 than the car will assume the speed given by the road it is on.  
+
+`Car.changeSpeed = [10, 3]`  
+>Specifies the new speed of the vehicle and the amount of time to change to that speed. [speed, time]
 
 `Car.track = 0`
 > Sets the gui to track the car. If not specified than option 0 will be chosen.  
-0 - The car will not be tracked.
+0 - The car will not be tracked.  
 1 - The car will be tracked buy the gui.
 
 `Car.color = [255,0,0,255]`  
@@ -41,6 +44,15 @@ The car object allows the user to create a car and give a route to follow throug
 
 `Car.size = 5`  
 > Sets the size of the highlight circle. The preset is 5.  
+
+`Car.speedMode = 32`  
+> Sets what the vehicle will ignore such as red lights, and maximum acceleration limits. 32 will allow the vehicle to ignore all laws and limits set by SUMO. More can be found [here](https://sumo.dlr.de/docs/TraCI/Change_Vehicle_State.html#speed_mode_0xb3).  
+
+`Car.tau = 0.1`  
+> Sets the reaction time of the driver in the simulation. Any value below the step size will result in a delayed response by the driver and may lead to collisions.  
+
+`Car.carParam = 1`
+> Allows the car to have collisions at intersections. The --collision.check-junctions option in the config.py file must be activated as well for a car to have a collision at an intersection.
 
 ## Traffic Light Object
 The traffic light object allows the user to create a traffic light in the scene and set the phases of the traffic light. The traffic light object controls sidewalks as well. The traffic light has three attributes name, state, and duration. Examples are as follows:
@@ -56,6 +68,9 @@ The traffic light object allows the user to create a traffic light in the scene 
 > g - denotes a turning light in which the driver must check traffic before  entering the intersection  
 > y - denotes a yellow light  
 > r - denotes a red light  
+
+`tl.duration = [20,5,20]`  
+> Sets the duration of each state given in the tl.state function.
 
 ## Pedestrian Object
 The pedestrian object allows the user to create a pedestrian and assign them a path to follow throughout the simulation. The pedestrian object has five attributes name, route, departTime, distance, and arrivalPos. Examples are as follows:
