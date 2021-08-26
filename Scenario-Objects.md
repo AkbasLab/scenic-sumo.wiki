@@ -1,5 +1,5 @@
 ## Car Object
-The car object allows the user to create a car and give a route to follow through the simulation. The car has four attributes name, route, distance, and lane. An example of each is given below.
+The car object allows the user to create a car and give a route to follow through the simulation. An example of each attribute is given below.
 
 `Car.name = "carName"`  
 > The car name must be unique.
@@ -52,10 +52,13 @@ The car object allows the user to create a car and give a route to follow throug
 > Sets the reaction time of the driver in the simulation. Any value below the step size will result in a delayed response by the driver and may lead to collisions.  
 
 `Car.carParam = 1`
-> Allows the car to have collisions at intersections. The --collision.check-junctions option in the config.py file must be activated as well for a car to have a collision at an intersection.
+> Allows the car to have collisions at intersections. The --collision.check-junctions option in the config.py file must be activated as well for a car to have a collision at an intersection.  
+
+`Car.parkPos = ["parkingLotName", 10]`  
+> The car will park in the parking lot given for the amount of time specified.
 
 ## Traffic Light Object
-The traffic light object allows the user to create a traffic light in the scene and set the phases of the traffic light. The traffic light object controls sidewalks as well. The traffic light has three attributes name, state, and duration. Examples are as follows:
+The traffic light object allows the user to create a traffic light in the scene and set the phases of the traffic light. The traffic light object controls sidewalks as well. The traffic light attribute examples are below.
 
 `tL.name = "trafficLight"`
 
@@ -73,7 +76,7 @@ The traffic light object allows the user to create a traffic light in the scene 
 > Sets the duration of each state given in the tl.state function.
 
 ## Pedestrian Object
-The pedestrian object allows the user to create a pedestrian and assign them a path to follow throughout the simulation. The pedestrian object has five attributes name, route, departTime, distance, and arrivalPos. Examples are as follows:
+The pedestrian object allows the user to create a pedestrian and assign them a path to follow throughout the simulation. The pedestrian attribute examples are as follows.
 
 `person.name = "Bill"`  
 > The pedestrian's name must be unique.
@@ -88,4 +91,25 @@ The pedestrian object allows the user to create a pedestrian and assign them a p
 > The pedestrian will be placed 10 units away from the starting node.
 
 `person.arrivalPos = 10`
-> Sets the pedestrians arrival position.
+> Sets the pedestrians arrival position.  
+
+##ParkingLot  
+The parking lot controls where parking lots are created and the style of the stalls that are available in that parking lot. The parking lot attribute examples are as follows.  
+
+`parkLot.name = "parkingLot"`  
+> Sets the name of the parking lot. Must be a unique name.  
+
+`parkLot.lane = "laneId"`  
+> Sets which lane will have parking spots attached to them.  
+
+`parkLot.startPos = 0`  
+> Sets when the parking lot starts on a given lane. The lane must be as long as the difference between the startPos and endPos.  
+
+`parkLot.endPos = 100` 
+> Sets when the parking lot ends on the given lane. the lane must be as long as the difference between the startPos and endPos.  
+
+`parkLot.capacity = 5`  
+> Sets the amount of parking spots in the parking lot area.  
+
+`parkLot.angle = 90`  
+> Sets the angle of the parking stalls. The parking angle is set to 90 so the car will be facing toward the road for default.
