@@ -93,7 +93,7 @@ The pedestrian object allows the user to create a pedestrian and assign them a p
 `person.arrivalPos = 10`
 > Sets the pedestrians arrival position.  
 
-##ParkingLot  
+## Parking Lot  
 The parking lot controls where parking lots are created and the style of the stalls that are available in that parking lot. The parking lot attribute examples are as follows.  
 
 `parkLot.name = "parkingLot"`  
