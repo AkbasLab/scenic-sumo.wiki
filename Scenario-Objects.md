@@ -22,6 +22,11 @@ Car.lane = 0
 Specifies the lane to spawn the vehicle on when the road has more than 1 lane.
 
 ```
+Car.laneMode = 0
+```
+Specifies the options for lane changing in the scene. More can be found [here]. (https://sumo.dlr.de/docs/TraCI/Change_Vehicle_State.html#lane_change_mode_0xb6)
+
+```
 Car.xPos = 0
 ```  
 Specifies the x position. Point 0,0 cannot be used, otherwise vehicle will spawn at regular spawn node.
