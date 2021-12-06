@@ -55,9 +55,9 @@ Car.speed = 10
 Sets the cars speed to the value given. If speed is -1 than the car will assume the speed given by the road it is on.  
 
 ```
-Car.changeSpeed = [10, 3]
+Car.changeSpeed = [10, 3, 10]
 ```  
-Specifies the new speed of the vehicle and the amount of time to change to that speed. [speed, time]
+Specifies the new speed of the vehicle and the amount of time to change to that speed. The last value is the time in the simulation at which the vehicle will start to slow down. [speed, time, simTime]
 
 ```
 Car.track = 0
