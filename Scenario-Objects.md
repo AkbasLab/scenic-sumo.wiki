@@ -189,3 +189,26 @@ Sets the amount of parking spots in the parking lot area.
 parkLot.angle = 90
 ```  
 Sets the angle of the parking stalls. The parking angle is set to 90 so the car will be facing toward the road for default.
+
+## Random Vehicles  
+This object adds random vehicles to the scene with some customizable variables. If this is referenced than a file will be created called trips.trips.xml, this file contains all the trips that will happen in the scene. This file will be overwritten when random vehicles are used in another Sumo map.  
+
+```
+randomCars = RandomTrips at 0 @ 0
+```  
+Instantiates the object.  
+
+```
+randomCars.minDistance = 10
+```  
+Sets the minimum distance that the start edge and end edge must be from each other.  
+
+```
+randomCars.maxDistance = 10
+```  
+Sets the maximum distance that the start edge and end edge can be from each other.  
+
+```
+randomCars.spawnPeriod = 10
+```  
+Sets the amount of time steps between each car spawning. This is set to 15 as a default. 
